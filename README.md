@@ -2,7 +2,7 @@
 
 **Senior Backend Engineer, Fintech**
 
-I build banking backends that move money safely and account for every transaction. I currently work on payments, lending and stablecoin transfers at a digital bank, mostly with NestJS and Node.js.
+I build banking backends that move money safely and account for every transaction. I currently work on a digital bank's super app: payments, transfers, the ledger, currency exchange, lending and blockchain transactions, mostly with NestJS and Node.js.
 
 [Portfolio](https://kaunghtett.github.io/) · [CV (PDF)](https://kaunghtett.github.io/MinKaungHtet-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/min-kaung-htet-567920151) · [minkaunghtet30@gmail.com](mailto:minkaunghtet30@gmail.com)
 
@@ -13,6 +13,7 @@ Open to new roles: Bangkok hybrid, or remote.
 | Project | What it does | Built with |
 | --- | --- | --- |
 | **Merchant payment gateway** | One-time and recurring payments, refunds and payouts, with versioned APIs | NestJS, Node.js, TypeScript |
+| **Ledger, transfers and exchange** | Sending and receiving money, currency exchange, agent top-ups and withdrawals, the bank ledger, and an order book connected to an external crypto exchange | NestJS, Node.js, TypeScript |
 | **USDT deposits and withdrawals** | Address checks, automated fees, and reconciliation of on-chain and bank records | NestJS, Polygon |
 | **Crypto-backed loans** | Checks collateral against market prices, issues margin calls and liquidates at the risk limit | NestJS, Node.js, TypeScript |
 | **Greenway** | Real-time chat, web pages and mobile APIs for a farming app with 100K+ downloads | Laravel, Vue.js, Express.js, Socket.IO |
