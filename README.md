@@ -22,6 +22,10 @@ Open to new roles worldwide, remote or hybrid.
 
 Most of this is private company code, so it isn't in my public repositories.
 
+## Public sample
+
+**[Ledger service](https://github.com/kaunghtett/ledger-service)**: a sample double-entry ledger in NestJS and PostgreSQL, with tests for concurrent payments. It shows how I handle retries, locking and history that never changes.
+
 ## Tools I use
 
 - **Backend:** NestJS, Node.js, Express.js, TypeScript, PHP, Laravel
