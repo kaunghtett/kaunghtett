@@ -6,7 +6,7 @@ I build banking backends that move money safely and account for every transactio
 
 [Portfolio](https://kaunghtett.github.io/) · [CV (PDF)](https://kaunghtett.github.io/MinKaungHtet-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/min-kaung-htet-567920151) · [minkaunghtet30@gmail.com](mailto:minkaunghtet30@gmail.com)
 
-Open to new roles worldwide, remote or hybrid.
+Open to new roles worldwide, remote preferred.
 
 ## What I've worked on
 
